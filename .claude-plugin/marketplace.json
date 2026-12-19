@@ -1,0 +1,16 @@
+{
+  "name": "opus-orchestrator",
+  "owner": {
+    "name": "Dawood Siddiq"
+  },
+  "plugins": [
+    {
+      "name": "opus-orchestrator",
+      "source": "./plugins/opus-orchestrator",
+      "description": "Run long, complex projects across many Claude Code sessions cheaply: an Opus coordinator plans and gates, fresh Sonnet/Haiku sessions build, an independent auditor must PASS before release."
+    }
+  ],
+  "metadata": {
+    "description": "Opus orchestrator skill for long, multi-session Claude Code development."
+  }
+}

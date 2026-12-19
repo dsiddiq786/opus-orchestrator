@@ -1,0 +1,7 @@
+{
+  "name": "opus-orchestrator",
+  "description": "Opus-as-orchestrator workflow for multi-session Claude Code development: briefs, session registry, audit gates, release discipline and owner reporting.",
+  "version": "1.0.0",
+  "author": { "name": "Dawood Siddiq" },
+  "license": "MIT"
+}
